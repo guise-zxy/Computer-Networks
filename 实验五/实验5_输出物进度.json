@@ -1,0 +1,529 @@
+{
+  "student": {
+    "name": "张馨怡",
+    "pinyin": "zhangxinyi",
+    "student_id": "202400401025",
+    "identity_source": "姓名拼音来自本聊天，中文姓名和学号来自既有实验2及实验4报告"
+  },
+  "saved": [
+    {
+      "file": "01_HCL初始拓扑.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-13de877f-75cb-4d3f-b763-0bf07679749d.png",
+      "sha256": "ad1472534384adc5fb3fe39285301eef6fa570fba0c5f95c1926979f650f26f4",
+      "type": "用户提供的原始截图"
+    },
+    {
+      "file": "03_仅配置RTA_RIP数据库与路由.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-436e5e06-5817-4510-a9a3-0dbc5b03b510.png",
+      "sha256": "52279db3be06eb37f9bf7f2af47cd90029d6fef9c098acec3e6bfe7c5b335099",
+      "type": "用户提供的原始截图"
+    },
+    {
+      "file": "02_RTA_RIP接口信息_用户粘贴输出.txt",
+      "source": "当前聊天中用户粘贴的 display rip 1 interface 输出",
+      "type": "用户原始文本，去除聊天转义并统一空白，非截图"
+    },
+    {
+      "file": "04_RTA恢复后_接口IP及RIP接口验证.txt",
+      "source": "当前聊天中用户粘贴的恢复后验证输出",
+      "type": "用户原始文本，去除聊天转义并统一空白，非截图"
+    },
+    {
+      "file": "05_RTB_RIP接口信息.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-252ffef4-b3f3-41e2-a948-47e405509a3a.png",
+      "sha256": "3820ba1c9cfa2a28abb665cbbe59d023e69c5018dd5461e04e52da3bfc291f48",
+      "type": "用户提供的原始截图",
+      "verified": "RTB三个RIP接口地址分别为10.1.0.2/24、10.3.0.1/24、10.5.0.1/24，RIPv1，Input/Output均On/On。截图未包含完整display ip interface brief，暂不判断Physical/Protocol状态。"
+    },
+    {
+      "file": "06_RTC_RIP接口信息.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-7018f13b-a1d6-4fb9-b4c1-9e7f6570ec0b.png",
+      "sha256": "25adfcd513f1d2d0e70057bee4f4bad404e6d9fdc074114b0299dc28e36200b9",
+      "type": "用户提供的原始截图",
+      "verified": "RTC三个RIP接口地址分别为10.2.0.2/24、10.3.0.2/24、10.6.0.1/24，RIPv1，Input/Output均On/On；未包含display ip interface brief，不据此判断Physical/Protocol状态。"
+    },
+    {
+      "file": "07_RTD_RIP接口信息.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-9c4c50ef-58ba-40ea-8a68-925cdcdf5a57.png",
+      "sha256": "ae06cc4cc5e125f335d501b506254eb34741ab19a2354bfb0acf4be22096b210",
+      "type": "用户提供的原始截图",
+      "verified": "RTD三个RIP接口地址分别为10.4.0.2/24、10.5.0.2/24、10.6.0.2/24，RIPv1，Input/Output均On/On；不包含Physical/Protocol状态表。"
+    },
+    {
+      "file": "08_全部配置完成_RTA_RIP数据库与路由.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-68f1e559-aa85-43d3-ad02-35e00f020d45.png",
+      "sha256": "4fff5945be4d9805fa20443592c7eadf90fc18ec9f795f1cc50494c40f769b54",
+      "type": "用户提供的原始截图",
+      "verified": "包含RTA的display rip 1 database和display rip 1 route完整输出：本地10.1.0.0/24、10.2.0.0/24、10.4.0.0/24代价0；远端10.3.0.0/24、10.5.0.0/24、10.6.0.0/24各有两条代价1的路由。"
+    },
+    {
+      "file": "09_RTB_接口IP与状态.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-d564af4a-6b08-480f-b38a-1038a9a388a1.png",
+      "sha256": "19cc84c1f472b12367857e8935862ca65325638a11ab0dc9f4670c9716e9860c",
+      "type": "用户提供的原始截图（包含用户红框标注）",
+      "verified": {
+        "interfaces": [
+          "GE0/0",
+          "GE0/1",
+          "GE0/2"
+        ],
+        "ip_addresses": [
+          "10.1.0.2/24",
+          "10.3.0.1/24",
+          "10.5.0.1/24"
+        ],
+        "physical": [
+          "up",
+          "up",
+          "up"
+        ],
+        "protocol": [
+          "up",
+          "up",
+          "up"
+        ]
+      }
+    },
+    {
+      "file": "10_RTC_接口IP与状态.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-93c7a765-55ac-4d88-ae10-cc8cfcea96db.png",
+      "sha256": "557a2ab4f4d67c3b478b7c93977584b95ca68fb8d097e686179df3b19db047b4",
+      "type": "用户提供的原始截图（包含用户红框标注）",
+      "verified": {
+        "interfaces": [
+          "GE0/0",
+          "GE0/1",
+          "GE0/2"
+        ],
+        "ip_addresses": [
+          "10.2.0.2/24",
+          "10.3.0.2/24",
+          "10.6.0.1/24"
+        ],
+        "physical": [
+          "up",
+          "up",
+          "up"
+        ],
+        "protocol": [
+          "up",
+          "up",
+          "up"
+        ]
+      }
+    },
+    {
+      "file": "11_RTD_接口IP与状态.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-0e5cb893-318b-4fe7-b13c-0abfa7b6082d.png",
+      "sha256": "53d506d3403825b8c539bd077539f386bfaf68e7f2dbf99bf185eab9d45880b9",
+      "type": "用户提供的原始截图（包含用户红框标注）",
+      "verified": {
+        "interfaces": [
+          "GE0/0",
+          "GE0/1",
+          "GE0/2"
+        ],
+        "ip_addresses": [
+          "10.4.0.2/24",
+          "10.5.0.2/24",
+          "10.6.0.2/24"
+        ],
+        "physical": [
+          "up",
+          "up",
+          "up"
+        ],
+        "protocol": [
+          "up",
+          "up",
+          "up"
+        ]
+      }
+    },
+    {
+      "file": "12_RTA_OSPF初始配置与接口状态.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-3de9417d-8e2b-421e-bd6f-69f3336422c2.png",
+      "sha256": "98664d3542f701fa0e3790ef1c832308016da6e24f05658b7f46158bd5a8fe6e",
+      "type": "用户提供的原始截图",
+      "verified": "截图显示四条Area 0 network命令，三个GE接口up/up且IP正确，Loop0为1.1.1.1/32、up/up(s)。"
+    },
+    {
+      "file": "13_RTA_OSPF进程信息_初始配置阶段.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-b3f3693f-631e-4683-b5a6-3ab4891909c2.png",
+      "sha256": "77598fae0852a9940e592d3e2e38c585768c6a73fedefc9da0ba968aaa13d006",
+      "type": "用户提供的原始截图",
+      "verified": "截图显示OSPF进程1，Router ID 1.1.1.1，Area 0.0.0.0，GE0/0 cost 1、Waiting。此为display ospf的部分输出，不作为完整邻居或路由验证。"
+    },
+    {
+      "file": "14_RTB_OSPF阶段接口状态.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-ffac0a17-fdc7-4bb6-a3f0-04e11229d954.png",
+      "sha256": "d94b6d595f7c8b003576272318f968bb65a521f80a7bb6a53fc7f20b2ad28e0e",
+      "type": "用户提供的原始截图",
+      "verified": "GE0/0、GE0/1、GE0/2分别为10.1.0.2/24、10.3.0.1/24、10.5.0.1/24，均up/up；Loop0为2.2.2.2/32、up/up(s)。"
+    },
+    {
+      "file": "15_RTB_OSPF邻居_已连接RTA.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-f375f489-6fbe-430f-87f8-cb9596f820cd.png",
+      "sha256": "dcfc83d0c53db3535eec3de9dbf5c0d72f61ad8d4b532afc142e26a5ed3c257b",
+      "type": "用户提供的原始截图",
+      "verified": "OSPF进程1、Router ID 2.2.2.2、Area 0.0.0.0；邻居Router ID 1.1.1.1，地址10.1.0.1，状态Full/DR，接口GE0/0。"
+    },
+    {
+      "file": "16_RTC_OSPF阶段接口状态.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-380f6e85-6d95-41df-805b-4d53e68c5cc8.png",
+      "sha256": "f9a3b23d6e6b6f5d1097a889b9a3cf5cfe6e51a4a27cca61ab072e9f3becaa05",
+      "type": "用户提供的原始截图",
+      "verified": "GE0/0、GE0/1、GE0/2分别为10.2.0.2/24、10.3.0.2/24、10.6.0.1/24，均up/up；Loop0为3.3.3.3/32、up/up(s)。"
+    },
+    {
+      "file": "17_RTC_OSPF邻居_已连接RTA与RTB.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-5279f584-29fe-407d-8e7f-67a564558771.png",
+      "sha256": "91c76bbd6d2048b808ba6a8e927744a52a1b1b1a24225ed935224aa78436b312",
+      "type": "用户提供的原始截图",
+      "verified": "OSPF进程1，Router ID 3.3.3.3，Area 0.0.0.0；RTA邻居1.1.1.1、10.2.0.1、Full/DR、GE0/0；RTB邻居2.2.2.2、10.3.0.1、Full/DR、GE0/1。末尾日志记录邻居从LOADING转为FULL。"
+    },
+    {
+      "file": "18_RTD_OSPF阶段接口状态.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-0e2bc703-4a3b-4686-85d3-d4b6add53914.png",
+      "sha256": "45f1cd975b1a57b568fcd466c7ec1aca2c3870268f8acf01bd1e9b6e064d9d8d",
+      "type": "用户提供的原始截图",
+      "verified": "GE0/0、GE0/1、GE0/2分别为10.4.0.2/24、10.5.0.2/24、10.6.0.2/24，均up/up；Loop0为4.4.4.4/32、up/up(s)。"
+    },
+    {
+      "file": "19_RTD_OSPF邻居_三台均Full.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-2dd3a9d9-d9a0-4099-90d3-721d0918d442.png",
+      "sha256": "e4ff2b7536cf67a2ac33374bc622aeeafebed0d929a75639fc1744ce45e13cea",
+      "type": "用户提供的原始截图",
+      "verified": "OSPF进程1，Router ID 4.4.4.4，Area 0.0.0.0；邻居1.1.1.1/10.4.0.1/GE0/0、2.2.2.2/10.5.0.1/GE0/1、3.3.3.3/10.6.0.1/GE0/2均为Full/DR。"
+    },
+    {
+      "file": "20_默认cost_RTA_OSPF路由邻居与LSDB.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-fdbdd08e-ddd8-4072-bb02-c0b1ef44e69a.png",
+      "sha256": "64dc39877962b93aa3b7932db107d2c912fcc22f66b9b1a3143e870ff8afc74b",
+      "type": "用户提供的原始截图",
+      "verified": "RTA路由输出完整；到10.3.0.0/24的cost为2，下一跳10.1.0.2与10.2.0.2。三邻居2.2.2.2、3.3.3.3、4.4.4.4均Full/BDR。LSDB包含4条Router LSA和6条Network LSA。"
+    },
+    {
+      "file": "21_默认cost_RTB_OSPF路由.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-1139e09b-8c54-44b2-a0ad-462bd3ae6d80.png",
+      "sha256": "9a01a83153b3d85054bab44825fee9e93c360757b0ea8351676a1afd109aec02",
+      "type": "用户提供的原始截图",
+      "verified": "RTB路由输出完整；到10.2.0.0/24的cost为2，下一跳10.1.0.1与10.3.0.2。"
+    },
+    {
+      "file": "22_默认cost_RTC_OSPF路由.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-33814878-fec1-45d3-811c-d266d587eaca.png",
+      "sha256": "025badac85ae8fd4b2a59acd98046610c92ad71f653a864d97980329704e9d93",
+      "type": "用户提供的原始截图",
+      "verified": "RTC路由输出完整；到10.1.0.0/24的cost为2，下一跳10.3.0.1与10.2.0.1。"
+    },
+    {
+      "file": "23_默认cost_RTD_OSPF路由.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-b6bbd1a8-20bb-43f0-9c9e-dbb973565db0.png",
+      "sha256": "b7a427c97e6b57091f6e5763051fd5d3e5c2c718d11e8aeb229b3a0b63f75948",
+      "type": "用户提供的原始截图",
+      "verified": "RTD路由输出完整；到10.3.0.0/24、10.1.0.0/24、10.2.0.0/24均cost2且各有两个下一跳。"
+    },
+    {
+      "file": "中间记录\\24_RTA_cost配置及中间路由.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-91be6592-958f-4ad9-aa5e-92d6be018b65.png",
+      "sha256": "3e81e61abb25297f8b21c4879a2c700689ac6d4e8f60162346f878deef691047",
+      "type": "用户提供的原始截图",
+      "stage": "cost修改尚未统一验证的中间状态",
+      "report_use": false,
+      "verified": "RTA GE0/0 cost5、GE0/1 cost10命令成功；到10.3.0.0/24 cost3下一跳10.4.0.2。上方有无效输入报错，报告不使用排错部分。"
+    },
+    {
+      "file": "中间记录\\25_RTA中间路由_重复设备.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-5d306baf-0f89-48ee-970a-7b4849814b00.png",
+      "sha256": "5cac9b1c36917c6edf2d9214182550c555749e004802a121dca8e72fb4612591",
+      "type": "用户提供的原始截图",
+      "stage": "cost修改尚未统一验证的中间状态",
+      "report_use": false,
+      "verified": "窗口及提示符为RTA，非RTB；不能作为RTB输出。"
+    },
+    {
+      "file": "中间记录\\26_RTC_cost尚未体现10的路由.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-dabb5923-260b-498f-9b02-1914f8c6822a.png",
+      "sha256": "9d92571db3d5efa65111c4f4e7840b73676cb6d0cf3e7977961b6f354da17f18",
+      "type": "用户提供的原始截图",
+      "stage": "cost修改尚未统一验证的中间状态",
+      "report_use": false,
+      "verified": "最新一段RTC路由中10.2.0.0/24为cost1、NextHop0.0.0.0；到1.1.1.1/32为cost1经10.2.0.1；到10.1.0.0/24为cost6经10.2.0.1。与目标RTC GE0/0 cost10不符；可能尚未配置或截图早于修改。"
+    },
+    {
+      "file": "中间记录\\27_RTD_cost修改过程中的路由.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-0a426e47-5348-4694-b3b4-ec8958ae0e27.png",
+      "sha256": "ccc22b38af38dfd0d3f20cfc12a7b3c59342b592dc973b0b6dcaf99dfccaee0d",
+      "type": "用户提供的原始截图",
+      "stage": "cost修改尚未统一验证的中间状态",
+      "report_use": false,
+      "verified": "最新一段RTD到10.1.0.0/24 cost6经10.4.0.1、到10.2.0.0/24 cost2经10.6.0.1，与RTC截图中GE0/0仍cost1相符。"
+    },
+    {
+      "file": "28_RTB_GE0_0_cost5_实际配置验证.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-a9ce7a11-2b68-4009-af2c-b7a10cf87aeb.png",
+      "sha256": "52e2875848c1f674927285d9730ad8217cbfcb06c020a2bb9ebef6232f71291d",
+      "type": "用户提供的原始截图",
+      "verified": "窗口MSR36-20_2，RTB GE0/0配置输出包含ip address 10.1.0.2 255.255.255.0及ospf cost5。截图上部为修正前旧路由，不能当修正后路由。报告只使用正常配置核对信息，不叙述恢复插曲。"
+    },
+    {
+      "file": "29_RTC_GE0_0_cost10_实际配置验证.png",
+      "source": "C:\\Users\\geniu\\AppData\\Local\\Temp\\codex-clipboard-a76552df-8303-4045-8f0d-bcb0cf180f99.png",
+      "sha256": "4366b6f851d2f03c90825eb673de2fc74868a3a14e0d02052a6b22280e5ef5d8",
+      "type": "用户提供的原始截图",
+      "verified": "窗口MSR36-20_3，RTC GE0/0实际配置输出包含ip address 10.2.0.2 255.255.255.0及ospf cost10。上方路由是配置前旧输出，不作为最终路由证据。"
+    }
+  ],
+  "missing": [
+    {
+      "stage": "RIP全部路由器配置完成",
+      "outputs": [
+        "最终拓扑图（接口标签清楚）",
+        "RTA: display rip 1 database",
+        "RTA: display rip 1 route",
+        "四台路由器: display ip interface brief",
+        "四台路由器: display rip 1 interface"
+      ],
+      "status": "核心RIP前后对比和接口记录齐全；仅最终清晰拓扑图待补。"
+    },
+    {
+      "stage": "OSPF基本配置完成、尚未改cost",
+      "outputs": [
+        "四台路由器: display ospf peer",
+        "四台路由器: display ospf routing",
+        "RTA: display ospf lsdb"
+      ],
+      "status": "四台路由与RTA peer/LSDB已收齐，邻接链路有前序截图支持。"
+    },
+    {
+      "stage": "OSPF按步骤4修改cost后",
+      "outputs": [
+        "四台路由器: display ospf routing",
+        "RTA、RTB、RTC的接口cost配置记录"
+      ]
+    },
+    {
+      "stage": "OSPF机柜实验",
+      "outputs": [
+        "实际设备拓扑和接口地址、cost配置记录",
+        "完成步骤4并将RTA GE0/2 cost设为9后，四台路由器的 display ospf routing",
+        "OSPF邻居状态输出"
+      ]
+    }
+  ],
+  "notes": [
+    "机柜实验需使用实际机柜材料，HCL材料不能作为机柜实测结果。",
+    "已有初始拓扑截图接口标签重叠，最终拓扑需补清晰版本。",
+    "不将预测结果写成实测结果。",
+    "实验地点与日期等待最终实际信息，不从旧实验直接套用。"
+  ],
+  "troubleshooting": [
+    {
+      "evidence": "输出物\\故障记录\\01_RTA误执行RTB配置_恢复前.png",
+      "finding": "MSR36-20_1原为RTA，在系统视图误执行RTB配置；设备名改为RTB_zhangxinyi，三个接口地址修改为RTB地址，RIP增加10.3.0.0和10.5.0.0。截图末尾停留在RIP视图，当前输入为尚未提交的quita。",
+      "state": "RTA接口IP和三个RIP接口已通过恢复后输出验证；下一步配置真正的RTB。未从本次输出单独验证额外network配置是否删除。"
+    },
+    {
+      "evidence": "输出物\\故障记录\\02_RTC用户视图执行改名_输出节选.txt",
+      "finding": "用户视图中尝试sysname；输出没有显示system-view成功执行。重复欢迎界面的原因尚未确认。",
+      "state": "后续正常截图已验证RTC设备名及三个RIP接口。排错不写入报告。",
+      "report_use": false
+    },
+    {
+      "evidence": "输出物\\故障记录\\03_RTB重复执行两段cost配置_截图关键行摘录.txt",
+      "report_use": false,
+      "finding": "用户新图确认RTB GE0/0先配置cost5后又配置cost10，两段均在RTB上执行；最新路由中10.1.0.0/24本地cost10。RTC是否改好仍未验证。",
+      "state": "先单独恢复RTB GE0/0 cost5并查看接口配置，完成后再切RTC。"
+    }
+  ],
+  "report_exclusions": {
+    "instruction": "用户明确要求：RTA误执行RTB配置及恢复插曲不写入报告。",
+    "exclude": [
+      "故障记录目录全部材料",
+      "04_RTA恢复后_接口IP及RIP接口验证.txt"
+    ],
+    "scope": "报告不叙述误配置、报错、恢复操作；恢复验证记录仅用于内部排查，最终报告使用后续正常实验阶段的输出。"
+  },
+  "current_step": "RTA GE0/0 cost5、GE0/1 cost10命令已见成功；RTB GE0/0 cost5与RTC GE0/0 cost10已由实际配置确认。等待收敛后重新采集四台display ospf routing，尚不进行RTA GE0/2 cost9实验。",
+  "rip_comparison": {
+    "before": "03_仅配置RTA_RIP数据库与路由.png",
+    "after": "08_全部配置完成_RTA_RIP数据库与路由.png",
+    "complete": true,
+    "observed_remote_routes": [
+      {
+        "destination": "10.3.0.0/24",
+        "cost": 1,
+        "next_hops": [
+          "10.1.0.2",
+          "10.2.0.2"
+        ]
+      },
+      {
+        "destination": "10.5.0.0/24",
+        "cost": 1,
+        "next_hops": [
+          "10.1.0.2",
+          "10.4.0.2"
+        ]
+      },
+      {
+        "destination": "10.6.0.0/24",
+        "cost": 1,
+        "next_hops": [
+          "10.2.0.2",
+          "10.4.0.2"
+        ]
+      }
+    ],
+    "observed_local_routes": [
+      "10.1.0.0/24",
+      "10.2.0.0/24",
+      "10.4.0.0/24"
+    ]
+  },
+  "rip_interface_verification_complete": true,
+  "ospf_initial": {
+    "RTA": {
+      "loopback": "1.1.1.1/32",
+      "router_id": "1.1.1.1",
+      "process": 1,
+      "area": "0.0.0.0",
+      "network_commands_observed": [
+        "1.1.1.1 0.0.0.0",
+        "10.1.0.0 0.0.0.255",
+        "10.2.0.0 0.0.0.255",
+        "10.4.0.0 0.0.0.255"
+      ],
+      "neighbor_and_route_verification": "等待其余三台完成OSPF配置后采集"
+    },
+    "RTB": {
+      "loopback": "2.2.2.2/32",
+      "router_id": "2.2.2.2",
+      "process": 1,
+      "area": "0.0.0.0",
+      "observed_neighbors": [
+        {
+          "router_id": "1.1.1.1",
+          "address": "10.1.0.1",
+          "state": "Full/DR",
+          "interface": "GE0/0"
+        }
+      ]
+    },
+    "RTC": {
+      "loopback": "3.3.3.3/32",
+      "router_id": "3.3.3.3",
+      "process": 1,
+      "area": "0.0.0.0",
+      "observed_neighbors": [
+        {
+          "router_id": "1.1.1.1",
+          "address": "10.2.0.1",
+          "state": "Full/DR",
+          "interface": "GE0/0"
+        },
+        {
+          "router_id": "2.2.2.2",
+          "address": "10.3.0.1",
+          "state": "Full/DR",
+          "interface": "GE0/1"
+        }
+      ]
+    },
+    "RTD": {
+      "loopback": "4.4.4.4/32",
+      "router_id": "4.4.4.4",
+      "process": 1,
+      "area": "0.0.0.0",
+      "observed_neighbors": [
+        {
+          "router_id": "1.1.1.1",
+          "address": "10.4.0.1",
+          "state": "Full/DR",
+          "interface": "GE0/0"
+        },
+        {
+          "router_id": "2.2.2.2",
+          "address": "10.5.0.1",
+          "state": "Full/DR",
+          "interface": "GE0/1"
+        },
+        {
+          "router_id": "3.3.3.3",
+          "address": "10.6.0.1",
+          "state": "Full/DR",
+          "interface": "GE0/2"
+        }
+      ]
+    }
+  },
+  "ospf_default_cost_baseline": {
+    "complete": true,
+    "all_four_routing_outputs_saved": true,
+    "RTA_peer_and_lsdb_saved": true,
+    "required_paths": [
+      {
+        "source": "RTA",
+        "destination": "10.3.0.0/24",
+        "cost": 2,
+        "next_hops": [
+          "10.1.0.2",
+          "10.2.0.2"
+        ],
+        "paths": [
+          "RTA-->RTB-->10.3.0.0/24",
+          "RTA-->RTC-->10.3.0.0/24"
+        ]
+      },
+      {
+        "source": "RTB",
+        "destination": "10.2.0.0/24",
+        "cost": 2,
+        "next_hops": [
+          "10.1.0.1",
+          "10.3.0.2"
+        ],
+        "paths": [
+          "RTB-->RTA-->10.2.0.0/24",
+          "RTB-->RTC-->10.2.0.0/24"
+        ]
+      },
+      {
+        "source": "RTC",
+        "destination": "10.1.0.0/24",
+        "cost": 2,
+        "next_hops": [
+          "10.3.0.1",
+          "10.2.0.1"
+        ],
+        "paths": [
+          "RTC-->RTB-->10.1.0.0/24",
+          "RTC-->RTA-->10.1.0.0/24"
+        ]
+      }
+    ],
+    "note": "Total nets 13包含等价路径重复记录，不表述为13个不同目的网段。"
+  },
+  "ospf_modified_cost": {
+    "complete": false,
+    "RTA_config_commands_observed": {
+      "GE0/0": 5,
+      "GE0/1": 10
+    },
+    "RTB_output": "GE0/0实际配置已确认cost5，最终路由待RTC改好后统一采集。",
+    "RTC_observation": "最新实际接口配置已确认GE0/0 cost10，旧截图cost1不再代表当前配置。",
+    "next_action": "在真正RTB确认GE0/0 cost5，在RTC设置GE0/0 cost10，全部完成收敛后统一重新采集四台路由。不得将中间状态标记为步骤4最终结果。",
+    "RTB_verified_config": {
+      "interface": "GE0/0",
+      "cost": 5,
+      "evidence": "28_RTB_GE0_0_cost5_实际配置验证.png"
+    },
+    "RTC_verified_config": {
+      "interface": "GE0/0",
+      "cost": 10,
+      "evidence": "29_RTC_GE0_0_cost10_实际配置验证.png"
+    },
+    "configuration_targets_verified": true
+  }
+}

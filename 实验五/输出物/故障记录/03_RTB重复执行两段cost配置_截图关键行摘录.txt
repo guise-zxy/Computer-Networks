@@ -1,0 +1,15 @@
+来源：本轮用户附图的关键行摘录；不是原始截图文件。排错记录不写入报告。
+
+窗口顶部选中MSR36-20_2，提示符为RTB_zhangxinyi。
+[RTB_zhangxinyi]system-view
+% Wrong parameter found at ^ position.
+[RTB_zhangxinyi]interface GigabitEthernet 0/0
+[RTB_zhangxinyi-GigabitEthernet0/0]ospf cost 5
+[RTB_zhangxinyi-GigabitEthernet0/0]quit
+[RTB_zhangxinyi]system-view
+% Wrong parameter found at ^ position.
+[RTB_zhangxinyi]interface GigabitEthernet 0/0
+[RTB_zhangxinyi-GigabitEthernet0/0]ospf cost 10
+[RTB_zhangxinyi-GigabitEthernet0/0]quit
+
+随后路由输出：本地10.1.0.0/24 cost10，NextHop0.0.0.0。

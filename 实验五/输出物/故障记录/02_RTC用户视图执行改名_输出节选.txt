@@ -1,0 +1,16 @@
+来源：用户在当前聊天粘贴的控制台输出。以下为关键行节选，省略版权横幅和空白行。
+
+Line con0 is available.
+Press ENTER to get started.
+<H3C>%Nov 30 21:04:26:762 2026 H3C SHELL/5/SHELL_LOGIN: Console logged in from con0.
+sysname RTC_zhangxinyi
+    ^
+
+Line con0 is available.
+Press ENTER to get started.
+<H3C>%Nov 30 21:04:27:107 2026 H3C SHELL/5/SHELL_LOGIN: Console logged in from con0.
+<H3C>sysname RTC_zhangxinyi
+    ^
+
+Line con0 is available.
+Press ENTER to get started.

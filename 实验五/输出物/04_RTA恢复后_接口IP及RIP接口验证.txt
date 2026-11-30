@@ -1,0 +1,46 @@
+[RTA_zhangxinyi]display ip interface brief
+*down: administratively down
+(s): spoofing  (l): loopback
+Interface           Physical Protocol IP address/Mask    VPN instance Description
+GE0/0               up       up       10.1.0.1/24        --           --
+GE0/1               up       up       10.2.0.1/24        --           --
+GE0/2               up       up       10.4.0.1/24        --           --
+GE5/0               down     down     --                 --           --
+GE5/1               down     down     --                 --           --
+GE6/0               down     down     --                 --           --
+GE6/1               down     down     --                 --           --
+Ser1/0              down     down     --                 --           --
+Ser2/0              down     down     --                 --           --
+Ser3/0              down     down     --                 --           --
+Ser4/0              down     down     --                 --           --
+[RTA_zhangxinyi]display rip 1 interface
+Total: 3
+
+ Interface: GigabitEthernet0/0
+    Address/Mask: 10.1.0.1/24         Version: RIPv1
+    MetricIn: 0                       MetricIn route policy: Not designated
+    MetricOut: 1                      MetricOut route policy: Not designated
+    Split-horizon/Poison-reverse: On/Off    Input/Output: On/On
+    Default route: Off
+    Update output delay:  20(ms)      Output count: 3
+    BFD: Disabled
+    Current number of packets/Maximum number of packets: 0/2000
+ Interface: GigabitEthernet0/1
+    Address/Mask: 10.2.0.1/24         Version: RIPv1
+    MetricIn: 0                       MetricIn route policy: Not designated
+    MetricOut: 1                      MetricOut route policy: Not designated
+    Split-horizon/Poison-reverse: On/Off    Input/Output: On/On
+    Default route: Off
+    Update output delay:  20(ms)      Output count: 3
+    BFD: Disabled
+    Current number of packets/Maximum number of packets: 0/2000
+ Interface: GigabitEthernet0/2
+    Address/Mask: 10.4.0.1/24         Version: RIPv1
+    MetricIn: 0                       MetricIn route policy: Not designated
+    MetricOut: 1                      MetricOut route policy: Not designated
+    Split-horizon/Poison-reverse: On/Off    Input/Output: On/On
+    Default route: Off
+    Update output delay:  20(ms)      Output count: 3
+    BFD: Disabled
+    Current number of packets/Maximum number of packets: 0/2000
+[RTA_zhangxinyi]

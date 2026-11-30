@@ -1,0 +1,31 @@
+[RTA_zhangxinyi]display rip 1 interface
+Total: 3
+
+ Interface: GigabitEthernet0/0
+    Address/Mask: 10.1.0.1/24         Version: RIPv1
+    MetricIn: 0                       MetricIn route policy: Not designated
+    MetricOut: 1                      MetricOut route policy: Not designated
+    Split-horizon/Poison-reverse: On/Off    Input/Output: On/On
+    Default route: Off
+    Update output delay:  20(ms)      Output count: 3
+    BFD: Disabled
+    Current number of packets/Maximum number of packets: 0/2000
+ Interface: GigabitEthernet0/1
+    Address/Mask: 10.2.0.1/24         Version: RIPv1
+    MetricIn: 0                       MetricIn route policy: Not designated
+    MetricOut: 1                      MetricOut route policy: Not designated
+    Split-horizon/Poison-reverse: On/Off    Input/Output: On/On
+    Default route: Off
+    Update output delay:  20(ms)      Output count: 3
+    BFD: Disabled
+    Current number of packets/Maximum number of packets: 0/2000
+ Interface: GigabitEthernet0/2
+    Address/Mask: 10.4.0.1/24         Version: RIPv1
+    MetricIn: 0                       MetricIn route policy: Not designated
+    MetricOut: 1                      MetricOut route policy: Not designated
+    Split-horizon/Poison-reverse: On/Off    Input/Output: On/On
+    Default route: Off
+    Update output delay:  20(ms)      Output count: 3
+    BFD: Disabled
+    Current number of packets/Maximum number of packets: 0/2000
+[RTA_zhangxinyi]

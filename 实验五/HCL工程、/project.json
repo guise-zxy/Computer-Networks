@@ -1,0 +1,39 @@
+{
+ "projectInfo": {
+  "name": "实验5_ospf",
+  "path": "hcl_8b5116031930",
+  "visibility": "0",
+  "introduction": "",
+  "label": []
+ },
+ "deviceInfoList": [
+  {
+   "resourceName": "MSR36-20_1",
+   "resourceCategory": "路由器",
+   "resourceModel": "MSR36-20",
+   "resourceVersion": "CMW7.1.064-R0821P11",
+   "configPath": "DeviceConfig\\MSR36-20_1.cfg"
+  },
+  {
+   "resourceName": "MSR36-20_2",
+   "resourceCategory": "路由器",
+   "resourceModel": "MSR36-20",
+   "resourceVersion": "CMW7.1.064-R0821P11",
+   "configPath": "DeviceConfig\\MSR36-20_2.cfg"
+  },
+  {
+   "resourceName": "MSR36-20_3",
+   "resourceCategory": "路由器",
+   "resourceModel": "MSR36-20",
+   "resourceVersion": "CMW7.1.064-R0821P11",
+   "configPath": "DeviceConfig\\MSR36-20_3.cfg"
+  },
+  {
+   "resourceName": "MSR36-20_4",
+   "resourceCategory": "路由器",
+   "resourceModel": "MSR36-20",
+   "resourceVersion": "CMW7.1.064-R0821P11",
+   "configPath": "DeviceConfig\\MSR36-20_4.cfg"
+  }
+ ]
+}
