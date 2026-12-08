@@ -1,0 +1,21 @@
+version = 5.10.3
+[vbox 127.0.0.1:16600]
+    workingdir = None
+    udp = 10000
+    [[MSR36-20 MSR36-20_1]]
+        device_id = 1
+        bridge_mac = 32-90-7c-ef-01-00
+        slot0 = MSR36 384
+        GE_0/0 = NIC:VirtualBox Host-Only Ethernet Adapter
+        x = -645.0
+        y = -420.0
+        z = 5.0
+[Non-vBox-DATA]
+    m11 = 1.7
+    m22 = 1.7
+    [[Cloud Host_1]]
+        symbol = Host
+        NIC:VirtualBox Host-Only Ethernet Adapter_0 = MSR36-20_1 GE_0/0
+        x = -998.0
+        y = -405.0
+        z = 5.0

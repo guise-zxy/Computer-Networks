@@ -1,0 +1,110 @@
+{
+  "source": "D:\\学习资料\\物联网\\教学大纲与培养方案\\计算机4大件\\计算机网络\\计算机网络\\实验\\实验五\\HCL工程、",
+  "destination": "D:\\学习资料\\物联网\\教学大纲与培养方案\\计算机4大件\\计算机网络\\计算机网络\\实验\\实验六\\HCL工程_实验6",
+  "source_unchanged": true,
+  "initial_copy_hashes_match": true,
+  "copied_files": [
+    {
+      "relative": ".gitignore",
+      "length": 23,
+      "sha256": "8C25AC8284D382B2393489575CECCE4885EDBBC065546AAEBA31FC25F3861519"
+    },
+    {
+      "relative": "ConfigDisk_backup.zip",
+      "length": 378910,
+      "sha256": "87049CC3AB34DC9E669D3D5B1E7B43C6F87474D069AC228B96936A71C22C2F0A"
+    },
+    {
+      "relative": "deviceversion.txt",
+      "length": 33,
+      "sha256": "C8F7B28A9D65C0373DE45AAE8C059AF866ECC1F9CB4E3E89AFFB979F90CFEECB"
+    },
+    {
+      "relative": "hcl_8b5116031930.net",
+      "length": 1414,
+      "sha256": "07DF712A0A0C2619A202F41E394264AC8BEBE12CBAF0BC54994D346091B2E0E4"
+    },
+    {
+      "relative": "hcl_8b5116031930.png",
+      "length": 153957,
+      "sha256": "7FD82497976C5A3DFDEA7B3F9B84FB512BB6AA74A41B5125BB60EBEB3855611F"
+    },
+    {
+      "relative": "project.json",
+      "length": 973,
+      "sha256": "2DBD9FE14DD2666DC21CD53E45B4C5FC7387DCB0CCEC5D1FABF6C9B59CF23928"
+    },
+    {
+      "relative": "README.md",
+      "length": 94,
+      "sha256": "F961AFB56E7ED048F2DE2845877E4796201511807961E8F175BA216F0BE281E3"
+    },
+    {
+      "relative": "ConfigDisk\\device1.vdi",
+      "length": 5255168,
+      "sha256": "4179DE03B5F6F706ABD94A72404C7B2DAE897A9BDD4DAEBFC6E517023B5E8DF5"
+    },
+    {
+      "relative": "ConfigDisk\\device2.vdi",
+      "length": 5255168,
+      "sha256": "5F59C36B599B7ECE5F6CF995C7B7E8A530A45CE18A68C82995019709D41A3074"
+    },
+    {
+      "relative": "ConfigDisk\\device3.vdi",
+      "length": 5255168,
+      "sha256": "0168AECD428DB748445DD748644F51EF501B261AD79C31EBCF5B9D1294E1FFD2"
+    },
+    {
+      "relative": "ConfigDisk\\device4.vdi",
+      "length": 5255168,
+      "sha256": "101DF278E40F0F43B473121484870D67793C901A11B1F150CFC1AD963B7DD61C"
+    },
+    {
+      "relative": "DeviceConfig\\MSR36-20_1.cfg",
+      "length": 2179,
+      "sha256": "E3942E210D80C7DC270D2ED57E27D780DB37A2DCCB5D93CD160988954BD5AEEF"
+    },
+    {
+      "relative": "DeviceConfig\\MSR36-20_2.cfg",
+      "length": 2179,
+      "sha256": "E3942E210D80C7DC270D2ED57E27D780DB37A2DCCB5D93CD160988954BD5AEEF"
+    },
+    {
+      "relative": "DeviceConfig\\MSR36-20_3.cfg",
+      "length": 2179,
+      "sha256": "E3942E210D80C7DC270D2ED57E27D780DB37A2DCCB5D93CD160988954BD5AEEF"
+    },
+    {
+      "relative": "DeviceConfig\\MSR36-20_4.cfg",
+      "length": 2179,
+      "sha256": "E3942E210D80C7DC270D2ED57E27D780DB37A2DCCB5D93CD160988954BD5AEEF"
+    },
+    {
+      "relative": "SerialFile\\MSR36-20_1.txt",
+      "length": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "relative": "SerialFile\\MSR36-20_2.txt",
+      "length": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "relative": "SerialFile\\MSR36-20_3.txt",
+      "length": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "relative": "SerialFile\\MSR36-20_4.txt",
+      "length": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    }
+  ],
+  "copy_edits": [
+    "仅修改.net中的workingdir为副本路径",
+    "仅修改project.json中的工程显示名为实验6_Wireshark"
+  ],
+  "device_configuration_changed": false,
+  "evidence_note": "实验五历史留证存在已记录缺项；副本保留当前配置盘和拓扑，不把当前状态计为过去阶段证据。",
+  "runtime_open_verified": false
+}

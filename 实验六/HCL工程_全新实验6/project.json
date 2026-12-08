@@ -1,0 +1,25 @@
+{
+ "projectInfo": {
+  "name": "HCL工程_全新实验6",
+  "path": "hcl_32bcce546447",
+  "visibility": "2",
+  "introduction": "",
+  "label": []
+ },
+ "deviceInfoList": [
+  {
+   "resourceName": "MSR36-20_1",
+   "resourceCategory": "路由器",
+   "resourceModel": "MSR36-20",
+   "resourceVersion": "CMW7.1.064-R0821P11",
+   "configPath": "DeviceConfig\\MSR36-20_1.cfg"
+  },
+  {
+   "resourceName": "Host_1",
+   "resourceCategory": "终端",
+   "resourceModel": "Host",
+   "resourceVersion": "",
+   "configPath": ""
+  }
+ ]
+}

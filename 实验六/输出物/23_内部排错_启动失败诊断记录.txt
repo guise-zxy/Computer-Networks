@@ -1,0 +1,13 @@
+本次启动失败只作内部排错，不进入提交报告。
+原始截图19：启动设备MSR36-20_1失败。
+原始截图20：实验六副本当前画布已改为Host_1与MSR36-20_1直连；磁盘.net尚保留旧四路由器拓扑，因此不能以磁盘文件取代当前UI状态。
+VirtualBox实际版本：6.0.14r133895。
+21号日志原文：HM: HMR3Init: Attempting fall back to NEM: AMD-V is not available
+21号日志原文：NEM: WHvCapabilityCodeHypervisorPresent is TRUE
+21号日志原文：Raw-mode is unavailable courtesy of Hyper-V. (VERR_SUPDRV_NO_RAW_MODE_HYPER_V_ROOT)
+结论：此次最新启动尝试在VirtualBox虚拟化层失败，Hyper-V已存在，当前路径不是日志报告的直接错误。尚未通过修复和启动复测完成验证；不保证副本无其他问题。
+22号HCL日志还包含The given session is busy，属于启动/重试时后端报告，不能用它替代更底层明确错误。
+只读检查：虚拟机当前poweroff；已挂载实验六副本ConfigDisk/device1.vdi；.vbox XML中的中文路径正确，CLI乱码属于显示解码，不能据此判断路径损坏。
+系统级CIM查询受限，未取得相关系统状态；bcdedit只读查询返回参数错误，未读取到启动配置，未改动系统配置。
+未执行：关闭Hyper-V、修改启动项、禁用内存完整性、升级VirtualBox、删改虚拟机或原工程。
+下一步：由用户在管理员CMD读取bcdedit /enum {current}，核对启动设置；如后续需改系统设置，说明对WSL2、Docker和虚拟化安全的影响并确认执行口径。
