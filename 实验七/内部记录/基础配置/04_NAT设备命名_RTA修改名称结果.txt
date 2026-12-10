@@ -1,0 +1,6 @@
+System View: return to User View with Ctrl+Z.
+[H3C]sysname RTA_zhangxinyi
+[RTA_zhangxinyi]return
+<RTA_zhangxinyi>
+<RTA_zhangxinyi>
+<RTA_zhangxinyi>

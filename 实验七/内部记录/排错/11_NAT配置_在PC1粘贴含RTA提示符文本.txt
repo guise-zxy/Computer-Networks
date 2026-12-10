@@ -1,0 +1,35 @@
+0 0.0.0.255
+                ^
+ % Wrong parameter found at '^' position.
+[PC1_zhangxinyi][RTA_zhangxinyi-acl-ipv4-basic-2000]quit
+                ^
+ % Wrong parameter found at '^' position.
+[PC1_zhangxinyi][RTA_zhangxinyi]nat address-group 1
+                ^
+ % Wrong parameter found at '^' position.
+[PC1_zhangxinyi][RTA_zhangxinyi-address-group-1]address 100.0.0.1 100.0.0.1
+                ^
+ % Wrong parameter found at '^' position.
+[PC1_zhangxinyi][RTA_zhangxinyi-address-group-1]quit
+                ^
+ % Wrong parameter found at '^' position.
+[PC1_zhangxinyi][RTA_zhangxinyi]interface GigabitEthernet 0/1
+                ^
+ % Wrong parameter found at '^' position.
+[PC1_zhangxinyi][RTA_zhangxinyi-GigabitEthernet0/1]nat outbound 2000 address-gro
+up 1 no-pat
+                ^
+ % Wrong parameter found at '^' position.
+[PC1_zhangxinyi][RTA_zhangxinyi-GigabitEthernet0/1]return
+                ^
+ % Wrong parameter found at '^' position.
+[PC1_zhangxinyi]
+[PC1_zhangxinyi]
+[PC1_zhangxinyi]
+[PC1_zhangxinyi]
+[PC1_zhangxinyi]
+[PC1_zhangxinyi]
+[PC1_zhangxinyi]
+[PC1_zhangxinyi]
+[PC1_zhangxinyi]
+[PC1_zhangxinyi]

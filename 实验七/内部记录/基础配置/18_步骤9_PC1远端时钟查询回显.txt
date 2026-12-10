@@ -1,0 +1,14 @@
+*******************************************************************************
+* Copyright (c) 2004-2021 New H3C Technologies Co., Ltd. All rights reserved.*
+* Without the owner's prior written consent,                                 *
+* no decompiling or reverse-engineering shall be allowed.                    *
+*******************************************************************************
+
+Login: 123
+Password:
+<RTB_zhangxinyi>
+<RTB_zhangxinyi>
+<RTB_zhangxinyi>
+<RTB_zhangxinyi>display clock
+21:22:14 UTC Thu 12/10/2026
+<RTB_zhangxinyi>

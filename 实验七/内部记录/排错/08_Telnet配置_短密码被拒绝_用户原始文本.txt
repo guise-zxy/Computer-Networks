@@ -1,0 +1,15 @@
+<RTB_zhangxinyi>system-view
+System View: return to User View with Ctrl+Z.
+[RTB_zhangxinyi]telnet server enable
+[RTB_zhangxinyi]line vty 0 63
+[RTB_zhangxinyi-line-vty0-63]authentication-mode scheme
+[RTB_zhangxinyi-line-vty0-63]quit
+[RTB_zhangxinyi]local-user 123 class manage
+New local user added.
+[RTB_zhangxinyi-luser-manage-123]password simple 321
+The new password is too short. It must contain at least 10 characters.
+[RTB_zhangxinyi-luser-manage-123]service-type telnet
+[RTB_zhangxinyi-luser-manage-123]authorization-attribute user-role network-admin
+
+[RTB_zhangxinyi-luser-manage-123]return
+<RTB_zhangxinyi>
